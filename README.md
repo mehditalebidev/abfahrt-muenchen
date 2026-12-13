@@ -51,3 +51,7 @@ To deploy to your own Wasmer account, edit `app.yaml`: set `owner` to your Wasme
 
 Data: departures, stops and notices from the unofficial MVG API; weather from
 [Open-Meteo](https://open-meteo.com). This project is not connected to MVG or MVV.
+
+## License
+
+MIT, see `LICENSE`.
